@@ -46,7 +46,7 @@ function calendar(day = S.day) {
   return {
     year, doy, season, week, weekday: i % WEEK_LEN,
     text: `${SEASONS[season].name} · 第${cn(week + 1)}周 · ${WEEKDAYS[i % WEEK_LEN].name}`,
-    yearText: `血煞历三百${cn(year)}年`,
+    yearText: `血煞历${'三百' + cn(year)}年`,   // 年数整个放进占位：英文版换成数字
   };
 }
 

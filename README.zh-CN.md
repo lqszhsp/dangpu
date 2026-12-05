@@ -14,6 +14,7 @@
 
 ![浏览器](https://img.shields.io/badge/浏览器直接玩-无需安装-3a2633?style=flat-square)
 ![手机](https://img.shields.io/badge/手机竖屏·电脑宽屏-都能玩-3a2633?style=flat-square)
+![语言](https://img.shields.io/badge/游戏文字-简体中文_·_English-3a2633?style=flat-square)
 ![AI 共创](https://img.shields.io/badge/人类设计·Claude_编程·gpt--image_美术-3a2633?style=flat-square)
 
 </div>
@@ -108,6 +109,8 @@
 手机竖屏、电脑宽屏，界面自动适配。
 
 不用安装，不用注册，**点开链接就能玩**，进度自动存在浏览器里。
+
+游戏有**中文**和**英文**两版：按浏览器的语言自动选，山门页右上角或「卷宗」里随时切换。
 
 <br>
 

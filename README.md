@@ -16,7 +16,7 @@
 
 ![Browser](https://img.shields.io/badge/runs_in_the_browser-no_install-3a2633?style=flat-square)
 ![Mobile](https://img.shields.io/badge/phone_portrait_·_desktop_widescreen-both_work-3a2633?style=flat-square)
-![Language](https://img.shields.io/badge/game_text-Simplified_Chinese-3a2633?style=flat-square)
+![Language](https://img.shields.io/badge/game_text-English_·_简体中文-3a2633?style=flat-square)
 ![Made with AI](https://img.shields.io/badge/human_design_·_Claude_code_·_gpt--image_art-3a2633?style=flat-square)
 
 </div>
@@ -112,7 +112,7 @@ Phone portrait or desktop widescreen — the layout adapts.
 
 No install, no sign-up: **just open the link and play**. Progress is saved in your browser.
 
-The game text is currently in **Simplified Chinese** only; the [player guide](guide/en/README.md) is in English.
+The game is in **English** and **Simplified Chinese**: it picks your browser's language, and you can switch at any time (top right of the title screen, or in the Records menu). The [player guide](guide/en/README.md) is in English too.
 
 <br>
 

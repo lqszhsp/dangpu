@@ -326,10 +326,12 @@ let talk = { text: '', i: 0 };
 
 function speechParts(text) {
   if (LAYOUT !== 'tall' || !text) return text ? [text] : [];
-  const max = Math.max(24, Math.floor(($('#scene').clientWidth - 112) / 18) * 2 - 1);   // 18px 字两行，末尾留一格给 ▼
+  // 英文字窄，一段能多放一倍字母；按句号、逗号分段
+  const en = I18N.on;
+  const max = Math.max(24, Math.floor(($('#scene').clientWidth - 112) / 18) * 2 - 1) * (en ? 2 : 1);
   const out = [];
-  const bits = text.match(/[^。！？!?…]+(?:[。！？!?…]+[」”’）)]*)?/g) || [text];
-  bits.flatMap(b => b.length > max ? b.match(/[^，、；]+[，、；]?/g) : [b]).forEach(b => {
+  const bits = (en ? text.match(/[^.!?…]+(?:[.!?…]+["')]*\s*)?/g) : text.match(/[^。！？!?…]+(?:[。！？!?…]+[」”’）)]*)?/g)) || [text];
+  bits.flatMap(b => b.length > max ? (en ? b.match(/[^,;:—]+[,;:—]?\s*/g) : b.match(/[^，、；]+[，、；]?/g)) : [b]).forEach(b => {
     if (out.length && out[out.length - 1].length + b.length <= max) out[out.length - 1] += b;
     else out.push(b);
   });
@@ -340,14 +342,16 @@ function speechParts(text) {
 let kwRe = null;
 function keywords(html) {
   if (!kwRe) {
-    const names = [...new Set([...Object.values(ITEMS).map(d => d.name), ...Object.values(CATS)])].filter(Boolean)
+    const names = [...new Set([...Object.values(ITEMS).map(d => d.name), ...Object.values(CATS)].filter(Boolean).map(tx))]
       .sort((a, b) => b.length - a.length).map(n => esc(n).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
-    kwRe = new RegExp(`${names.join('|')}|\\d+(?:[–-]\\d+)?(?:\\s?灵石)?`, 'g');
+    kwRe = I18N.on ? new RegExp(`\\b(?:${names.join('|')})\\b|\\d+(?:[–-]\\d+)?(?:\\s?spirit stones?)?`, 'g')
+      : new RegExp(`${names.join('|')}|\\d+(?:[–-]\\d+)?(?:\\s?灵石)?`, 'g');
   }
   return html.replace(kwRe, m => `<b class="kw">${m}</b>`);
 }
 
 function renderSpeech(text) {
+  text = tx(text);   // 英文：整句先译好，要紧字眼才标得上英文名
   if (talk.text !== text) talk = { text, i: 0 };
   const parts = speechParts(text), sp = $('#speech');
   talk.i = Math.min(talk.i, Math.max(0, parts.length - 1));
@@ -1697,6 +1701,7 @@ function showTitle() {
   $('#title-screen').innerHTML = `<img class="title-bg" src="${asset('scene', 'title_bg')}" alt="">
     <div class="title-box"><h1>魔门当铺</h1><h2>· 来路不明 ·</h2>
       <p>人、仙、魔、妖四方争斗。你在血煞宗杂役区开了间当铺。<br>租子一涨再涨——买下铺契之前，别被执法堂锁走。</p>
+      <button class="btn small ghost lang-btn" data-act="lang" translate="no">${I18N.on ? '中文' : 'English'}</button>
       <div class="title-btns">${hasSave() ? '<button class="btn primary big" data-act="continue">续上前缘</button>' : ''}
         <button class="btn big ${hasSave() ? '' : 'primary'}" data-act="new">新开一局</button></div></div>`;
 }
@@ -1757,8 +1762,15 @@ const HANDLERS = {
   'to-title': () => showTitle(),
   'modal-close': () => { closeModal(); renderAll(); },
   menu: () => openModal(() => modalHTML(`<h3>卷宗</h3><p>进度会在每天清晨自动存档。</p>
-    <div class="h-btns"><button class="btn" data-act="lore-book">见闻录（${Object.keys(S.lore || {}).length}）</button><button class="btn" data-act="save-quit">存档并回山门</button><button class="btn ghost" data-act="modal-close">继续经营</button></div>`)),
+    <div class="h-btns"><button class="btn" data-act="lore-book">见闻录（${Object.keys(S.lore || {}).length}）</button><button class="btn" data-act="save-quit">存档并回山门</button><button class="btn" data-act="lang" translate="no">${I18N.on ? '中文' : 'English'}</button><button class="btn ghost" data-act="modal-close">继续经营</button></div>`)),
   'save-quit': () => { save(); showTitle(); },
+  // 换语言：存档与游戏里的字都是中文，只是画出来时译，换了马上重画
+  lang: () => I18N.set(I18N.on ? 'zh' : 'en', () => {
+    kwRe = null; talk = { text: '', i: 0 };
+    if (!S) { if (modal) modal(); else showTitle(); return; }
+    renderAll();
+    if (modal) modal();
+  }),
   open: () => { if (handBusy()) return; openShop(); closeModal(); HANDLERS.next(); },
   next: () => {
     if (handBusy()) return;

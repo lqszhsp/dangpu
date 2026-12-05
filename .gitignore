@@ -9,3 +9,7 @@ __pycache__/
 *.pyc
 .DS_Store
 tools/guide/en-missing.json
+
+# tools/i18n 的工作目录：待译与译好的分批文件，并进 js/i18n/en.js 后就没用了
+tools/i18n/todo/
+tools/i18n/done/

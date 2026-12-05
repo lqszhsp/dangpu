@@ -67,7 +67,7 @@ function wantNeed(c, p) {
 const needUnit = c => c.craving || (c.wantId && isConsumable(c.wantId)) ? '份' : '件';
 // 说出口的件数：两份，不说二份
 const needCn = n => n === 2 ? '两' : cn(n);
-const needText = c => `${c.need || 1} ${needUnit(c)}`;
+const needText = c => needUnit(c) === '份' ? `${c.need || 1} 份` : `${c.need || 1} 件`;   // 写成整句，英文版才查得到
 // 他开口说要几件；心心念念的、冲着柜里那件来的、送礼的、权贵，一听就是一件，不必多说
 function needLine(c) {
   if (!c.wantCat || c.noble || c.attracted || c.wishId || c.wantFake) return '';
