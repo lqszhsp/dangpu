@@ -112,7 +112,7 @@ Phone portrait or desktop widescreen — the layout adapts.
 
 No install, no sign-up: **just open the link and play**. Progress is saved in your browser.
 
-The game text is currently in **Simplified Chinese** only.
+The game text is currently in **Simplified Chinese** only; the [player guide](guide/en/README.md) is in English.
 
 <br>
 
@@ -150,8 +150,8 @@ Gameplay inspired by **Probably Stolen**, transplanted into a xianxia world of d
 
 ## More
 
-- 📖 [Player guide](guide/README.md) (Chinese) — openings, recipes, scavenging, characters, the Enforcement Hall…
-- 🛠️ [Developer notes](docs/开发说明.md) (Chinese) — mechanics, running locally, tests and tools
+- 📖 [Player guide](guide/en/README.md) — openings, recipes, scavenging, characters, the Enforcement Hall…
+- 🛠️ [Developer notes](docs/DEVELOPMENT.md) — mechanics, running locally, tests and tools
 - 📄 [MIT License](LICENSE) — fork it, remix it, open your own pawnshop
 
 <div align="center">
