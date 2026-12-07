@@ -12,7 +12,7 @@
 
 [![Play online](https://img.shields.io/badge/▶_Play_online-click_and_play-b3262e?style=for-the-badge)](https://lqszhsp.github.io/dangpu/)
 &nbsp;
-[![License: MIT](https://img.shields.io/badge/License-MIT-d4a24c?style=for-the-badge)](LICENSE)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-d4a24c?style=for-the-badge)](LICENSE)
 
 ![Browser](https://img.shields.io/badge/runs_in_the_browser-no_install-3a2633?style=flat-square)
 ![Mobile](https://img.shields.io/badge/phone_portrait_·_desktop_widescreen-both_work-3a2633?style=flat-square)
@@ -152,7 +152,7 @@ Gameplay inspired by **Probably Stolen**, transplanted into a xianxia world of d
 
 - 📖 [Player guide](guide/en/README.md) — openings, recipes, scavenging, characters, the Enforcement Hall…
 - 🛠️ [Developer notes](docs/DEVELOPMENT.md) — mechanics, running locally, tests and tools
-- 📄 [MIT License](LICENSE) — fork it, remix it, open your own pawnshop
+- 📄 [CC0 1.0 — public domain](LICENSE) — all code, art and text are dedicated to the public domain: use them for anything, commercial or not, no permission or attribution needed (a credit is appreciated but optional). Fork it, remix it, open your own pawnshop
 
 <div align="center">
 <br>

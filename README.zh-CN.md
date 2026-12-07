@@ -10,7 +10,7 @@
 
 [![在线试玩](https://img.shields.io/badge/▶_在线试玩-点开即玩-b3262e?style=for-the-badge)](https://lqszhsp.github.io/dangpu/)
 &nbsp;
-[![License: MIT](https://img.shields.io/badge/License-MIT-d4a24c?style=for-the-badge)](LICENSE)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-d4a24c?style=for-the-badge)](LICENSE)
 
 ![浏览器](https://img.shields.io/badge/浏览器直接玩-无需安装-3a2633?style=flat-square)
 ![手机](https://img.shields.io/badge/手机竖屏·电脑宽屏-都能玩-3a2633?style=flat-square)
@@ -150,7 +150,7 @@ gpt-image
 
 - 📖 [玩家攻略](guide/README.md) —— 开局、配方、拾荒、人物、执法堂……
 - 🛠️ [开发说明](docs/开发说明.md) —— 机制设计、本地运行、测试与工具
-- 📄 [MIT 许可](LICENSE) —— 欢迎 Fork、改编，做你自己的当铺
+- 📄 [CC0 1.0 公有领域](LICENSE) —— 代码、美术、文字全部以 CC0 1.0 放弃版权、捐入公有领域：商用、改编、转载都不用打招呼，也不必署名（署名我们会很高兴）。欢迎 Fork，做你自己的当铺
 
 <div align="center">
 <br>
