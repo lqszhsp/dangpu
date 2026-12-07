@@ -18,21 +18,21 @@ BG = (24, 14, 22)
 GOLD = (226, 186, 110)
 DIM = (170, 140, 150)
 
-# 英文版的标签：中文 → 英文。人名用拼音
+# 英文版的标签：中文 → 英文。人名与游戏、攻略一致：保留姓氏，名换成合乎身份的英文词或英文名（见 tools/guide/en-terms.md）
 EN = {
     # 神态
     '平常': 'Neutral', '欢喜': 'Pleased', '恼怒': 'Angry', '惊惧': 'Afraid', '狡黠': 'Sly', '情蛊': 'Love-struck', '受控': 'Enthralled', '萎靡': 'Wasted',
     # 势力
     '人族': 'Mortals', '仙门': 'Immortal Sect', '魔宗': 'Demon Sect', '妖族': 'Yao Spirits',
     # 人物与身份
-    '沈素心': 'Shen Suxin', '巷口女郎中': 'Alley Physician', '圆行': 'Yuanxing', '行脚僧': 'Wandering Monk',
-    '鲁铁锤': 'Lu Tiechui', '街炉铁匠': 'Street Blacksmith', '苏采苓': 'Su Cailing', '采药女散修': 'Herb-Gathering Cultivator',
-    '白传灯': 'Bai Chuandeng', '老妪传功长老': 'Elder of Teachings', '岳青石': 'Yue Qingshi', '镇岳院护山武修': 'Mountain Warden',
-    '苏晚音': 'Su Wanyin', '回音谷箫师': 'Echo Valley Flautist', '段映火': 'Duan Yinghuo', '百炼山女铸器师': 'Forge Mistress',
-    '屠百蛊': 'Tu Baigu', '肥硕养蛊师': 'Gu Breeder', '万锦罗': 'Wan Jinluo', '成年鬼市舞伶': 'Ghost Market Dancer',
-    '鬼灯婆': 'Granny Ghostlamp', '老妪魂灯守': 'Soul-Lamp Keeper', '阎缝九': 'Yan Fengjiu', '粗粝女炼尸匠': 'Corpse Refiner',
-    '敖巡澜': 'Ao Xunlan', '河龙巡水使': 'River Dragon Patrol', '兔采薇': 'Tu Caiwei', '兔妖采药少女': 'Rabbit Herb Girl',
-    '丹翎羽': 'Dan Lingyu', '丹凤司羽使': 'Phoenix Envoy', '鸮更夜': 'Xiao Gengye', '鸮妖夜更': 'Owl Night Watch',
+    '沈素心': 'Clara Shen', '巷口女郎中': 'Alley Physician', '圆行': 'Brother Wander', '行脚僧': 'Wandering Monk',
+    '鲁铁锤': 'Hammer Lu', '街炉铁匠': 'Street Blacksmith', '苏采苓': 'Sorrel Su', '采药女散修': 'Herb-Gathering Cultivator',
+    '白传灯': 'Beacon Bai', '老妪传功长老': 'Elder of Teachings', '岳青石': 'Flint Yue', '镇岳院护山武修': 'Mountain Warden',
+    '苏晚音': 'Vesper Su', '回音谷箫师': 'Echo Valley Flautist', '段映火': 'Ember Duan', '百炼山女铸器师': 'Forge Mistress',
+    '屠百蛊': 'Swarm Tu', '肥硕养蛊师': 'Gu Breeder', '万锦罗': 'Damask Wan', '成年鬼市舞伶': 'Ghost Market Dancer',
+    '鬼灯婆': 'Granny Ghostlamp', '老妪魂灯守': 'Soul-Lamp Keeper', '阎缝九': 'Stitch Yan', '粗粝女炼尸匠': 'Corpse Refiner',
+    '敖巡澜': 'Tidewarden Ao', '河龙巡水使': 'River Dragon Patrol', '兔采薇': 'Fern Tu', '兔妖采药少女': 'Rabbit Herb Girl',
+    '丹翎羽': 'Plume Dan', '丹凤司羽使': 'Phoenix Envoy', '鸮更夜': 'Vigil Xiao', '鸮妖夜更': 'Owl Night Watch',
     # 品阶与货
     '下品': 'Low', '中品': 'Mid', '上品': 'High', '极品': 'Supreme',
     '筑基丹': 'Foundation Pill', '青铜古镜': 'Bronze Mirror', '古玉佩': 'Jade Pendant', '血婴丹': 'Blood Infant Pill',

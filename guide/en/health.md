@@ -41,17 +41,17 @@ Once you've met someone with medical skill (they've been to your shop), you can 
 
 | Healer | Title | Faction | Appears around day | Treats | Base fee per level |
 | --- | --- | --- | --- | --- | --- |
-| **Liu Qingluo** | Wandering Snake Healer | Yao | 6 | Injured, Poisoned | 20 |
-| **Shen Suxin** | Alley Physician | Mortals | 6 | Injured, Poisoned | 30 |
-| **Xu Xingzhen** | Wandering Healer | Mortals | 36 | Injured, Poisoned, Qi Deviation | 45 |
+| **Ivy Liu** | Wandering Snake Healer | Yao | 6 | Injured, Poisoned | 20 |
+| **Clara Shen** | Alley Physician | Mortals | 6 | Injured, Poisoned | 30 |
+| **Needle Xu** | Wandering Healer | Mortals | 36 | Injured, Poisoned, Qi Deviation | 45 |
 
 The fee depends on the total levels of the conditions on you that they can treat; the better your rapport, the cheaper it is, and the greedy ask for more. Only offending the healer personally (rapport down to Hostile) makes them refuse you; your reputation, good or bad, isn't held against you. Taking Dying as an example:
 
 | Healer | Hostile | Cold | Neutral | Friendly | Close |
 | --- | --- | --- | --- | --- | --- |
-| **Liu Qingluo** | refuses | 80 | 50 | 30 | 10 |
-| **Shen Suxin** | refuses | 130 | 80 | 50 | 20 |
-| **Xu Xingzhen** | refuses | 200 | 120 | 70 | 30 |
+| **Ivy Liu** | refuses | 80 | 50 | 30 | 10 |
+| **Clara Shen** | refuses | 130 | 80 | 50 | 20 |
+| **Needle Xu** | refuses | 200 | 120 | 70 | 30 |
 
 ## Characters get hurt, fall ill and die too
 

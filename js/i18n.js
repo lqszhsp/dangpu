@@ -143,10 +143,15 @@ const I18N = (() => {
   const WRAP = { '“': ['”', '"', '"'], '「': ['」', '"', '"'], '『': ['』', '"', '"'], '‘': ['’', "'", "'"], '（': ['）', '(', ')'], '(': [')', '(', ')'] };
   const MEASURE = { 份: ['portion', 'portions'], 件: ['piece', 'pieces'], 样: ['kind', 'kinds'], 次: ['time', 'times'], 日: ['day', 'days'], 天: ['day', 'days'], 瓶: ['bottle', 'bottles'] };
 
-  // 人名：随机生成的“姓 + 名”（姓、名的拼音在 I18N_EN_NAMES）
+  // 人名：随机生成的“姓 + 名”（people.js genName）。I18N_EN_NAMES 按派系分：姓留拼音，名换成英文，写作“名 姓”；
+  // 名里带 {s} 的是句式（三 → Third {s}）。同一个姓在两个派系都有（白），按名字落在哪个派系的名单里定
   function nameOf(s) {
-    const { sur = {}, given = {} } = names();
-    for (let i = 1; i < s.length && i <= 2; i++) if (sur[s.slice(0, i)] && given[s.slice(i)]) return `${sur[s.slice(0, i)]} ${given[s.slice(i)]}`;
+    for (const { sur = {}, given = {} } of Object.values(names())) {
+      for (let i = 1; i < s.length && i <= 2; i++) {
+        const a = sur[s.slice(0, i)], b = given[s.slice(i)];
+        if (a && b) return b.includes('{s}') ? b.replace('{s}', a) : `${b} ${a}`;
+      }
+    }
     return null;
   }
 

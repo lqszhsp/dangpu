@@ -2,7 +2,7 @@
 // 游戏的英文版：js/i18n/en.js 是词典（中文 → 英文），js/i18n.js 在页面上照着译。这个工具从源码里取句子、对账。
 //   node tools/i18n/i18n.mjs check            对账：源码里每一句都要有译文，占位 {0}… 一个不能少；cast.mjs ready 上线检查也跑这一项
 //   node tools/i18n/i18n.mjs missing [每批条数] 缺的译文分批写到 tools/i18n/todo/NNN.json（带出处与源码），译好写成 tools/i18n/done/NNN.json：{ 中文: 英文 }
-//   node tools/i18n/i18n.mjs merge            把 tools/i18n/done/*.json 并进词典（占位对不上的不收，列出来）
+//   node tools/i18n/i18n.mjs merge            把 tools/i18n/done/*.json 并进词典（占位对不上的不收，列出来），并进去的批次随即删掉
 //   node tools/i18n/i18n.mjs prune            删掉源码里已经没有的句子
 //   node tools/i18n/i18n.mjs tx <中文>         用页面上同一套规则译一句，看效果
 // 译名约定见 tools/guide/en-terms.md；攻略的 tools/guide/en.json 里有的名称、说明，新句子先照它填上
@@ -28,15 +28,10 @@ export function writeDict({ dict, names }) {
   const body = o => Object.keys(o).sort().map(k => `${JSON.stringify(k)}: ${JSON.stringify(o[k])},`).join('\n');
   fs.mkdirSync(path.dirname(DICT), { recursive: true });
   fs.writeFileSync(DICT, `// 英文词典（中文 → 英文）：tools/i18n/i18n.mjs 维护，js/i18n.js 照着把页面译成英文。{0}、{1}…… 是占位，英文里可以换位置，一个不能少
-// I18N_EN_NAMES：随机生成的人名（姓、名）的拼音
+// I18N_EN_NAMES：随机生成的路人名字，按派系：姓用拼音，名换成英文（写作“名 姓”；名里带 {s} 的是句式，如 Third {s}）
 'use strict';
 const I18N_EN_NAMES = {
- sur: {
-${body(names.sur || {})}
- },
- given: {
-${body(names.given || {})}
- },
+${Object.entries(names).map(([f, n]) => ` ${f}: {\n  sur: {\n${body(n.sur || {})}\n  },\n  given: {\n${body(n.given || {})}\n  },\n },`).join('\n')}
 };
 const I18N_EN = {
 ${body(dict)}
@@ -94,13 +89,15 @@ function merge() {
   for (const f of fs.readdirSync(DONE).filter(f => f.endsWith('.json')).sort()) {
     const o = JSON.parse(fs.readFileSync(path.join(DONE, f), 'utf8'));
     for (const [k, v] of Object.entries(o)) {
-      if (k === '__names') { for (const g of ['sur', 'given']) d.names[g] = Object.assign(d.names[g] || {}, v[g]); continue; }
+      if (k === '__names') { for (const [f, n] of Object.entries(v)) { const t = d.names[f] = d.names[f] || { sur: {}, given: {} }; Object.assign(t.sur, n.sur); Object.assign(t.given, n.given); } continue; }
       const e = badValue(k, v);
       if (e) { rej.push(`${f} ${k}：${e}`); continue; }
       d.dict[k] = v; ok++;
     }
   }
   writeDict(d);
+  // 并进去的批次删掉：留着下回再 merge，会把后来改过的译文又盖回去
+  for (const f of fs.readdirSync(DONE).filter(f => f.endsWith('.json'))) fs.rmSync(path.join(DONE, f));
   console.log(`并进 ${ok} 句`);
   if (rej.length) { console.log(`不收 ${rej.length} 句：`); rej.slice(0, 40).forEach(r => console.log(`  ${r}`)); }
 }

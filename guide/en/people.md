@@ -98,7 +98,7 @@ There are four powers inside the Blood Fiend Sect. Deal with one often enough an
 
 | Clique | Head | Rival | Likes | Eye | Notes |
 | --- | --- | --- | --- | --- | --- |
-| **Enforcement Hall** | Elder Leng | Young Sect Master's Clique | Intel, Talismans, Array Gear | 3 | They handle punishments and confiscations. Get in with them and the best goods from raided households pass through your hands first, and stolen goods can be made legitimate. |
+| **Enforcement Hall** | Elder Leng | Young Sect Master's Clique | Information, Talismans, Array Gear | 3 | They handle punishments and confiscations. Get in with them and the best goods from raided households pass through your hands first, and stolen goods can be made legitimate. |
 | **War Hall** | Elder Tu | Pill Hall | Artifacts, Corpse Puppets, Souls, Talismans | 2 | All the front's supplies pass through here. Arms orders pay well, and prisoners of war are sold by the pound. |
 | **Pill Hall** | Elder Yao | War Hall | Pills, Spirit Materials, Yao Parts, Yao Plants | 3 | The sect's pill business. Win exclusive distribution and your pills sell easily; rare herbs are also allotted to you at ration prices. |
 | **Young Sect Master's Clique** | Young Master Blood | Enforcement Hall | Curios, Artifacts, Spirit Drinks | 1 | The Young Sect Master and his pack of dandies. Free-spending, poor-eyed and obsessed with face; the nobles at his soirées are all lambs for the slaughter. |
@@ -170,65 +170,65 @@ Besides the few who are in the servants' quarter from the start, the people belo
 
 | Character | Title | Faction | Appears around day | Chance | Wants | Heals |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Liu Qingluo** | Wandering Snake Healer | Yao | 6 | 50% | Blood Lingzhi | Injured, Poisoned |
-| **Shen Suxin** | Alley Physician | Mortals | 6 | 50% | Blood Lingzhi | Injured, Poisoned |
-| **Lu Tiechui** | Street Blacksmith | Mortals | 6 | 50% | Dark Iron Ingot |  |
-| **Zhao Fengchen** | Post Road Porter | Mortals | 6 | 50% | Forging Jade Slip |  |
-| **Hua Li'er** | Kitten Yao | Yao | 6 | 40% | Spirit Fruit |  |
-| **Zhou Yunshu** | Rice Merchant's Bookkeeper | Mortals | 7 | 50% | Dark Iron Ingot |  |
-| **He Xiaoman** | Fishing Village Boy | Mortals | 7 | 50% | Cracked Alms Bowl |  |
-| **Lin Xiaozhi** | Weaving Girl | Mortals | 7 | 50% | Yao Beast Hide |  |
+| **Ivy Liu** | Wandering Snake Healer | Yao | 6 | 50% | Blood Lingzhi | Injured, Poisoned |
+| **Clara Shen** | Alley Physician | Mortals | 6 | 50% | Blood Lingzhi | Injured, Poisoned |
+| **Hammer Lu** | Street Blacksmith | Mortals | 6 | 50% | Dark Iron Ingot |  |
+| **Dusty Zhao** | Post Road Porter | Mortals | 6 | 50% | Forging Jade Slip |  |
+| **Tabby** | Kitten Yao | Yao | 6 | 40% | Spirit Fruit |  |
+| **Rue Zhou** | Rice Merchant's Bookkeeper | Mortals | 7 | 50% | Dark Iron Ingot |  |
+| **Sprout He** | Fishing Village Boy | Mortals | 7 | 50% | Cracked Alms Bowl |  |
+| **Bobbin Lin** | Weaving Girl | Mortals | 7 | 50% | Yao Beast Hide |  |
 | **Half-Immortal Lu** | Fortune Teller | Mortals | 8 | 40% | Spirit Wine |  |
-| **Lingbo** | Narcissus Yao | Yao | 8 | 40% | Ageless Beauty Pill |  |
-| **Sun Mihe** | Rice Shopkeeper | Mortals | 9 | 50% | Dark Iron Ingot |  |
-| **Jiang Shoudu** | Old Boatman | Mortals | 9 | 50% | Broken Sword Scrap |  |
+| **Narcissa** | Narcissus Yao | Yao | 8 | 40% | Ageless Beauty Pill |  |
+| **Millet Sun** | Rice Shopkeeper | Mortals | 9 | 50% | Dark Iron Ingot |  |
+| **Old Ford Jiang** | Old Boatman | Mortals | 9 | 50% | Broken Sword Scrap |  |
 | **Midwife Xu** | Back-Alley Midwife | Mortals | 9 | 50% | Dewdrop Herb |  |
-| **Zhu Qiniang** | Spider Spirit | Yao | 9 | 40% | Cloud Brocade Robe |  |
-| **Yuechan** | Rabbit Yao Dancer | Yao | 10 | 40% | Ageless Beauty Pill |  |
-| **Ao Xunlan** | River Dragon Patrol | Yao | 11 | 50% | Fire-Gathering Array Disk |  |
-| **Dan Lingyu** | Phoenix Envoy | Yao | 11 | 50% | Yao Beast Hide |  |
-| **Xiong Yanzhi** | Bear Yao Porter | Yao | 11 | 50% | Dark Iron Ore |  |
-| **Manshu** | Datura Yao | Yao | 12 | 40% | Calming Incense |  |
-| **Hui Qiaosuo** | Rat Yao Locksmith | Yao | 13 | 50% | Bronze Mirror |  |
-| **Li Yueqiao** | Carp Yao Traveler | Yao | 13 | 50% | Jade Pendant |  |
-| **Xiao Gengye** | Owl Night Watch | Yao | 13 | 50% | Broken Sword Scrap |  |
-| **Zhu Shanye** | Boar Yao Mountain Trader | Yao | 14 | 50% | Blood Lingzhi |  |
-| **Lang Xiaoshan** | Wolf Yao Mountain Scout | Yao | 14 | 50% | Broken Sword Scrap |  |
-| **Tu Caiwei** | Rabbit Herb Girl | Yao | 14 | 50% | Spirit Herb Seed |  |
-| **Lu Zhiyao** | Deer Yao Weaver | Yao | 16 | 50% | Yao Beast Hide |  |
-| **Gui Shouyuan** | Turtle Yao Ferryman | Yao | 16 | 50% | Cracked Alms Bowl |  |
-| **He Baizhi** | Crane Yao Herb Keeper | Yao | 16 | 50% | Spirit Herb Seed |  |
-| **Li Duangang** | Artificer | Demon Sect | 18 | 50% | Dark Iron Ingot |  |
-| **Tu Baigu** | Gu Breeder | Demon Sect | 18 | 50% | Gu Egg |  |
-| **Yan Fengjiu** | Corpse Refiner | Demon Sect | 18 | 50% | Blood-Rune Amulet |  |
-| **Si Hongxiu** | Gu Perfumer | Demon Sect | 20 | 50% | Spirit Wine |  |
-| **Wan Jinluo** | Ghost Market Dancer | Demon Sect | 20 | 50% | Jade Pendant |  |
-| **Wan Xiaomu** | Puppet Workshop Apprentice | Demon Sect | 20 | 50% | Mechanical Puppet |  |
-| **Leng Zhiyuan** | Talisman Shop Apprentice | Demon Sect | 22 | 50% | Blood-Rune Amulet |  |
-| **Mu Qingdan** | Pill Hall Alchemist | Demon Sect | 22 | 50% | Qi Restoring Pill |  |
-| **Dugu Que** | Ritual Refiner | Demon Sect | 22 | 50% | Dark Iron Ore |  |
+| **Seventh Lady Zhu** | Spider Spirit | Yao | 9 | 40% | Cloud Brocade Robe |  |
+| **Selene** | Rabbit Yao Dancer | Yao | 10 | 40% | Ageless Beauty Pill |  |
+| **Tidewarden Ao** | River Dragon Patrol | Yao | 11 | 50% | Fire-Gathering Array Disk |  |
+| **Plume Dan** | Phoenix Envoy | Yao | 11 | 50% | Yao Beast Hide |  |
+| **Ursa Xiong** | Bear Yao Porter | Yao | 11 | 50% | Dark Iron Ore |  |
+| **Belladonna** | Datura Yao | Yao | 12 | 40% | Calming Incense |  |
+| **Tumbler Hui** | Rat Yao Locksmith | Yao | 13 | 50% | Bronze Mirror |  |
+| **Moonbridge Li** | Carp Yao Traveler | Yao | 13 | 50% | Jade Pendant |  |
+| **Vigil Xiao** | Owl Night Watch | Yao | 13 | 50% | Broken Sword Scrap |  |
+| **Bracken Zhu** | Boar Yao Mountain Trader | Yao | 14 | 50% | Blood Lingzhi |  |
+| **Ridge Lang** | Wolf Yao Mountain Scout | Yao | 14 | 50% | Broken Sword Scrap |  |
+| **Fern Tu** | Rabbit Herb Girl | Yao | 14 | 50% | Spirit Herb Seed |  |
+| **Skein Lu** | Deer Yao Weaver | Yao | 16 | 50% | Yao Beast Hide |  |
+| **Old Shellback Gui** | Turtle Yao Ferryman | Yao | 16 | 50% | Cracked Alms Bowl |  |
+| **Angelica He** | Crane Yao Herb Keeper | Yao | 16 | 50% | Spirit Herb Seed |  |
+| **Anvil Li** | Artificer | Demon Sect | 18 | 50% | Dark Iron Ingot |  |
+| **Swarm Tu** | Gu Breeder | Demon Sect | 18 | 50% | Gu Egg |  |
+| **Stitch Yan** | Corpse Refiner | Demon Sect | 18 | 50% | Blood-Rune Amulet |  |
+| **Rouge Si** | Gu Perfumer | Demon Sect | 20 | 50% | Spirit Wine |  |
+| **Damask Wan** | Ghost Market Dancer | Demon Sect | 20 | 50% | Jade Pendant |  |
+| **Splinter Wan** | Puppet Workshop Apprentice | Demon Sect | 20 | 50% | Mechanical Puppet |  |
+| **Kite Leng** | Talisman Shop Apprentice | Demon Sect | 22 | 50% | Blood-Rune Amulet |  |
+| **Celadon Mu** | Pill Hall Alchemist | Demon Sect | 22 | 50% | Qi Restoring Pill |  |
+| **Old Hollow Dugu** | Ritual Refiner | Demon Sect | 22 | 50% | Dark Iron Ore |  |
 | **Granny Ghostlamp** | Soul-Lamp Keeper | Demon Sect | 23 | 50% | Soul-Snaring Bell |  |
-| **Qin Zhengxian** | Echo Valley Zither Master | Immortal Sect | 23 | 50% | Yao Beast Hide |  |
-| **Su Wanyin** | Echo Valley Flautist | Immortal Sect | 23 | 50% | Forging Jade Slip |  |
-| **Zhong Huaiyuan** | Echo Valley Chime Master | Immortal Sect | 25 | 50% | Bronze Mirror |  |
-| **Duan Yinghuo** | Forge Mistress | Immortal Sect | 25 | 50% | Dark Iron Ingot |  |
-| **Qian Shiqi** | Artifact Appraiser | Immortal Sect | 25 | 50% | Bronze Mirror |  |
-| **Fu Shoumo** | Talisman Master | Immortal Sect | 27 | 50% | Taiqing Talisman |  |
-| **Chu Zhiyan** | Talisman Papermaker | Immortal Sect | 27 | 50% | Filter Sand |  |
-| **Mo Yanqing** | Talisman Ink Mixer | Immortal Sect | 27 | 50% | Dark Iron Essence |  |
-| **Ye Danping** | Green Furnace Alchemist | Immortal Sect | 29 | 50% | Qi Restoring Pill |  |
-| **Lu Pinxiang** | Green Furnace Pill Tester | Immortal Sect | 29 | 50% | Dewdrop Herb |  |
-| **Heng Zhenyi** | Array Master | Immortal Sect | 29 | 50% | Fire-Gathering Array Disk |  |
-| **Shi Kanmai** | Vein Surveyor | Immortal Sect | 31 | 50% | Forging Jade Slip |  |
-| **Yue Qingshi** | Mountain Warden | Immortal Sect | 31 | 50% | Yao Beast Hide |  |
-| **Wen Lingqi** | Spirit Beast Healer | Immortal Sect | 31 | 50% | Blood Lingzhi |  |
-| **Lin Shoujuan** | Sect Apprentice | Immortal Sect | 32 | 50% | Forging Jade Slip |  |
-| **Su Zhengqi** | Array Hall Clerk | Immortal Sect | 32 | 50% | Yao Beast Hide |  |
-| **Tao Yunhe** | Spirit Gardener | Immortal Sect | 32 | 50% | Spirit Herb Seed |  |
-| **Bai Chuandeng** | Elder of Teachings | Immortal Sect | 34 | 50% | Fragmentary Manual |  |
-| **Song Yunyou** | Wandering Taoist | Mortals | 34 | 50% | Taiqing Talisman |  |
-| **Yu Wangchuan** | Fisher-Hermit Cultivator | Mortals | 34 | 50% | Jade Pendant |  |
-| **Su Cailing** | Herb-Gathering Cultivator | Mortals | 36 | 50% | Blood Lingzhi |  |
-| **Xu Xingzhen** | Wandering Healer | Mortals | 36 | 50% | Dewdrop Herb | Injured, Poisoned, Qi Deviation |
-| **Shi Jianzhen** | Array Scavenger | Mortals | 36 | 50% | Fire-Gathering Array Disk |  |
-| **Yuanxing** | Wandering Monk | Mortals | 38 | 50% | Fragmentary Manual |  |
+| **Chord Qin** | Echo Valley Zither Master | Immortal Sect | 23 | 50% | Yao Beast Hide |  |
+| **Vesper Su** | Echo Valley Flautist | Immortal Sect | 23 | 50% | Forging Jade Slip |  |
+| **Old Yonder Zhong** | Echo Valley Chime Master | Immortal Sect | 25 | 50% | Bronze Mirror |  |
+| **Ember Duan** | Forge Mistress | Immortal Sect | 25 | 50% | Dark Iron Ingot |  |
+| **Touchstone Qian** | Artifact Appraiser | Immortal Sect | 25 | 50% | Bronze Mirror |  |
+| **Old Inkwell Fu** | Talisman Master | Immortal Sect | 27 | 50% | Taiqing Talisman |  |
+| **Vellum Chu** | Talisman Papermaker | Immortal Sect | 27 | 50% | Filter Sand |  |
+| **Ebon Mo** | Talisman Ink Mixer | Immortal Sect | 27 | 50% | Dark Iron Essence |  |
+| **Temperance Ye** | Green Furnace Alchemist | Immortal Sect | 29 | 50% | Qi Restoring Pill |  |
+| **Clove Lu** | Green Furnace Pill Tester | Immortal Sect | 29 | 50% | Dewdrop Herb |  |
+| **Armilla Heng** | Array Master | Immortal Sect | 29 | 50% | Fire-Gathering Array Disk |  |
+| **Old Dowser Shi** | Vein Surveyor | Immortal Sect | 31 | 50% | Forging Jade Slip |  |
+| **Flint Yue** | Mountain Warden | Immortal Sect | 31 | 50% | Yao Beast Hide |  |
+| **Kindred Wen** | Spirit Beast Healer | Immortal Sect | 31 | 50% | Blood Lingzhi |  |
+| **Quill Lin** | Sect Apprentice | Immortal Sect | 32 | 50% | Forging Jade Slip |  |
+| **Tassel Su** | Array Hall Clerk | Immortal Sect | 32 | 50% | Yao Beast Hide |  |
+| **Primrose Tao** | Spirit Gardener | Immortal Sect | 32 | 50% | Spirit Herb Seed |  |
+| **Beacon Bai** | Elder of Teachings | Immortal Sect | 34 | 50% | Fragmentary Manual |  |
+| **Cloudroam Song** | Wandering Taoist | Mortals | 34 | 50% | Taiqing Talisman |  |
+| **Riverwatch Yu** | Fisher-Hermit Cultivator | Mortals | 34 | 50% | Jade Pendant |  |
+| **Sorrel Su** | Herb-Gathering Cultivator | Mortals | 36 | 50% | Blood Lingzhi |  |
+| **Needle Xu** | Wandering Healer | Mortals | 36 | 50% | Dewdrop Herb | Injured, Poisoned, Qi Deviation |
+| **Tinker Shi** | Array Scavenger | Mortals | 36 | 50% | Fire-Gathering Array Disk |  |
+| **Brother Wander** | Wandering Monk | Mortals | 38 | 50% | Fragmentary Manual |  |

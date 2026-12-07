@@ -59,6 +59,10 @@ when the guide is built; prose should use the same wording. When adding a transl
 
 ## People
 
+**Names.** Not pinyin. Keep the Chinese surname in pinyin and turn the given name into an English word or English given name that fits the person's background, written English-style (given name first): 冷翡 Jade Leng, 柳青萝 Ivy Liu, 鲁铁锤 Hammer Lu, 刘癞子 Scabby Liu. Epithets stay epithets (Half-Immortal Lu, Midwife Xu, Granny Ghostlamp, Broken-Bowl Chen). Yao without a surname get one evocative name (凌波 Narcissa, 曼殊 Belladonna, 月婵 Selene). Mortals sound plain, the Demon Sect sharp, the Immortal Sect refined, the Yao like their animal or plant. Every name is in `tools/guide/en.json` (guide) and `js/i18n/en.js` (game); random passer-by given names are in `I18N_EN_NAMES` at the top of `js/i18n/en.js`.
+
+人名不用拼音：姓留拼音，名换成合乎身份的英文词或英文名，按英文习惯“名 姓”。
+
 | 中文 | English |
 | --- | --- |
 | 声望 | reputation |

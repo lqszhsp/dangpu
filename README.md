@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-<img src="docs/readme/title.webp" alt="Demon Sect Pawnshop: Of Dubious Origin" width="100%">
+<img src="docs/readme/title.en.webp" alt="Demon Sect Pawnshop: Of Dubious Origin" width="100%">
 
 # Demon Sect Pawnshop · Of Dubious Origin
 
@@ -29,7 +29,7 @@ A masked immortal swordsman comes to sell a Foundation Pill and quietly asks aft
 **You can be a good person. It's just that, here, good people can't always pay next week's rent.**
 
 <p align="center">
-  <img src="docs/readme/counter_wide.webp" alt="Serving a customer at the counter" width="100%">
+  <img src="docs/readme/counter_wide.en.webp" alt="Serving a customer at the counter" width="100%">
 </p>
 
 ## What you'll do
@@ -55,7 +55,7 @@ Mortals, immortal sects, the demon sect and the yao each have their own temper, 
 
 </td>
 <td width="45%" valign="top">
-<img src="docs/readme/appraise_tall.webp" alt="Appraising with the demon-revealing mirror: forged spots glow" width="100%">
+<img src="docs/readme/appraise_tall.en.webp" alt="Appraising with the demon-revealing mirror: forged spots glow" width="100%">
 </td>
 </tr>
 </table>
@@ -93,8 +93,8 @@ Save enough to buy the deed — then watch deed tax, seal fees and the Enforceme
 When it's over, the game draws a personality web from everything you did this run and gives you a title:
 
 <p align="center">
-  <img src="docs/readme/ending.webp" alt="Ending: the deed is yours" width="49%">
-  <img src="docs/readme/ending_profile.webp" alt="Shopkeeper profile: The Smiling Swindler" width="49%">
+  <img src="docs/readme/ending.en.webp" alt="Ending: the deed is yours" width="49%">
+  <img src="docs/readme/ending_profile.en.webp" alt="Shopkeeper profile: The Smiling Swindler" width="49%">
 </p>
 
 > **The Smiling Swindler** — All smiles at the counter, then sells fakes as the real thing the moment your back is turned. The neighbors say you're an honest dealer — they just haven't found out yet.
@@ -105,7 +105,7 @@ Which one will you be?
 
 <table>
 <tr>
-<td width="40%"><img src="docs/readme/counter_tall.webp" alt="Phone portrait layout" width="100%"></td>
+<td width="40%"><img src="docs/readme/counter_tall.en.webp" alt="Phone portrait layout" width="100%"></td>
 <td valign="middle">
 
 Phone portrait or desktop widescreen — the layout adapts.

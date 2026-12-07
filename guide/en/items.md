@@ -235,7 +235,7 @@ The base price is what a Mid-quality piece is valued at; what it actually sells 
 | **Messenger Sparrow** | 110 | 1×1 | — | Peddler (Demon Sect rep 0) | Kept in the Beast Pen: pecks 1 Spirit Herb Seed or Spirit Fruit each night. Once half grown, it flies out at night to eavesdrop and sometimes brings back a slip with market news (1 Intel, at most 1 per night). Two adults may hatch chicks. |
 | **Jade-Faced Cat** | 200 | 1×1 | luxury | craft it, buy it from customers, or luck | Kept in the Beast Pen: eats 1 Beast Feed or Rotten Bones each night and produces nothing; it just looks pretty. Two adults occasionally have a litter of kittens, and noble daughters and inner-sect young masters all want one to take home. Worth most in peaceful times. |
 
-### Intel
+### Information
 
 | Item | Base price | Size | Flags | Where to get it | Notes |
 | --- | --- | --- | --- | --- | --- |
